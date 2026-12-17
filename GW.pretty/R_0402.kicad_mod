@@ -1,0 +1,145 @@
+(footprint "R_0402"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.006205 -0.011805 0)
+		(layer "F.Fab")
+		(uuid "58ea707a-9a72-460f-a066-a37753c04654")
+		(effects
+			(font
+				(size 0.26 0.26)
+				(thickness 0.039)
+			)
+		)
+	)
+	(property "Value" "R_0402"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ccf94944-10f9-43f1-963b-cea6be603c20")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3dff6b2c-cb02-4432-82d2-6e8214917c4b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "60e71edd-636b-49e7-9606-7ef55a8efb3d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "JLCPCB" "C25905"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ba2c4f0-d9a4-461f-8778-926ea293af6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.525 -0.27)
+		(end 0.525 -0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d76f7656-0fae-4d70-9ba3-0430b76a4f46")
+	)
+	(fp_line
+		(start -0.525 0.27)
+		(end -0.525 -0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "656f43e8-3d29-41f5-8bf2-1b4d39e0e1aa")
+	)
+	(fp_line
+		(start 0.525 -0.27)
+		(end 0.525 0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "21a3416c-e4d0-4dab-bb61-09b3fc6ad321")
+	)
+	(fp_line
+		(start 0.525 0.27)
+		(end -0.525 0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d55f7dc7-7ad5-4903-a01b-96a2b3282e2a")
+	)
+	(pad "" smd roundrect
+		(at -0.51 0)
+		(size 0.64 0.74)
+		(layers "F.Mask")
+		(roundrect_rratio 0.289062)
+		(uuid "d3b95fee-3333-4d54-ba6d-205050886c0b")
+	)
+	(pad "" smd roundrect
+		(at 0.51 0)
+		(size 0.64 0.74)
+		(layers "F.Mask")
+		(roundrect_rratio 0.289062)
+		(uuid "1d8db299-f905-40af-8611-a4e1f59eca47")
+	)
+	(pad "1" smd roundrect
+		(at -0.51 0)
+		(size 0.54 0.64)
+		(layers "F.Cu" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "063863fe-ad21-48d4-9b55-701a1f12e43a")
+	)
+	(pad "2" smd roundrect
+		(at 0.51 0)
+		(size 0.54 0.64)
+		(layers "F.Cu" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "fbbd2694-466b-4223-9bfe-a0b569c788d0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

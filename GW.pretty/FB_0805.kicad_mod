@@ -1,0 +1,146 @@
+(footprint "FB_0805"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.011955 -0.022855 0)
+		(layer "F.Fab")
+		(uuid "0ae91a95-18d0-4c04-ab59-d7ba22c5eb8b")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Value" "FB_0805"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17c02161-0d78-4421-94c9-1def35e21586")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb7f0354-5d0e-4a11-bb86-d36108872d08")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af8c6b6e-88a5-423c-9d77-7d220f7d63df")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "JLCPCB" "C1015"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ccb606b6-1fda-4185-a7a5-0c198db4c0dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1 -0.45)
+		(end 1 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d2d1899f-6ae1-4f01-ab06-f8cf78a28a27")
+	)
+	(fp_line
+		(start -1 0.45)
+		(end -1 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "16ca0014-e698-47dd-9dd0-5f81f2bb206c")
+	)
+	(fp_line
+		(start 1 -0.45)
+		(end 1 0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e1703dd1-1301-4d4e-996a-1da45a21ccbe")
+	)
+	(fp_line
+		(start 1 0.45)
+		(end -1 0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8c029b6d-95e9-46ac-905f-e1f13423be83")
+	)
+	(fp_line (start -1.53 -0.93)(end 1.53 -0.93)(stroke(width 0.16)(type solid))(layer "F.SilkS")(uuid "e417fcf6-0c39-42dd-8ffe-a1eeed906801"))
+	(pad "" smd roundrect
+		(at -1.0625 0)
+		(size 0.975 1.3)
+		(layers "F.Mask")
+		(roundrect_rratio 0.275641)
+		(uuid "201608a4-58b4-44f5-bcc9-ae1c4bde0884")
+	)
+	(pad "" smd roundrect
+		(at 1.0625 0)
+		(size 0.975 1.3)
+		(layers "F.Mask")
+		(roundrect_rratio 0.275641)
+		(uuid "3f3934e5-83e7-4516-8f9c-d4d687549a9a")
+	)
+	(pad "1" smd roundrect
+		(at -1.0625 0)
+		(size 0.875 1.2)
+		(layers "F.Cu" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "fe396cfb-bd36-4934-9311-582e7704bcf8")
+	)
+	(pad "2" smd roundrect
+		(at 1.0625 0)
+		(size 0.875 1.2)
+		(layers "F.Cu" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "7f0e7aa5-3c62-4ac3-93e0-5b8cb1cf2a7c")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
