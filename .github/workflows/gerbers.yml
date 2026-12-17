@@ -29,11 +29,12 @@ jobs:
       - name: Check the board and export fabrication files
         if: steps.check.outputs.on_main == 'true'
         run: |
-          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -e GITHUB_REF_NAME \
             -v "$PWD:/work" -w /work kicad/kicad:10.0.7 sh -ec '
               kicad-cli pcb drc --severity-error --refill-zones --format json \
-                -o drc.json GW.kicad_pcb
+                -D "GIT_VERSION=$GITHUB_REF_NAME" -o drc.json GW.kicad_pcb
               kicad-cli pcb export gerbers --check-zones --subtract-soldermask \
+                -D "GIT_VERSION=$GITHUB_REF_NAME" \
                 --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts \
                 --use-drill-file-origin --no-protel-ext -o gerbers/ GW.kicad_pcb
               kicad-cli pcb export drill --excellon-separate-th --drill-origin plot \
