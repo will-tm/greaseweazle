@@ -4533,17 +4533,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GW:Jumper"
+		(symbol "GW:SolderJumper_NC"
 			(pin_names
 				(offset 0.635)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
-			(in_pos_files yes)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
+			(property "Reference" "SJ"
 				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4554,7 +4554,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Jumper"
+			(property "Value" "USB 5V"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4598,7 +4598,7 @@
 					)
 				)
 			)
-			(symbol "Jumper_0_1"
+			(symbol "SolderJumper_NC_0_1"
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
@@ -4612,10 +4612,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.5875 1.27) (xy -0.889 1.651) (xy 0 1.778) (xy 0.889 1.651) (xy 1.5875 1.27)
+						(xy -1.524 0) (xy 1.524 0)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -4634,7 +4634,7 @@
 					)
 				)
 			)
-			(symbol "Jumper_1_1"
+			(symbol "SolderJumper_NC_1_1"
 				(pin passive line
 					(at -5.08 0 0)
 					(length 3.556)
@@ -21551,17 +21551,17 @@
 		)
 	)
 	(symbol
-		(lib_id "GW:Jumper")
+		(lib_id "GW:SolderJumper_NC")
 		(at 156.21 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "ee3a6585-f5ec-53d1-8203-15bf31eb2ab7")
-		(property "Reference" "JP1"
+		(property "Reference" "SJ1"
 			(at 156.21 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21571,7 +21571,7 @@
 				)
 			)
 		)
-		(property "Value" "Jumper"
+		(property "Value" "USB 5V"
 			(at 156.21 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21581,7 +21581,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GW:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "GW:SolderJumper_2_Cuttable"
 			(at 156.21 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -21613,18 +21613,6 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C5116481"
-			(at 156.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.143 1.143)
-				)
-				(justify left)
-			)
-		)
 		(pin "1"
 			(uuid "a7c4d364-d076-5a35-b46e-83b03a3e6787")
 		)
@@ -21634,7 +21622,7 @@
 		(instances
 			(project "GW"
 				(path "/1e522c6d-cbab-5112-bd74-6a0b1c7778d4"
-					(reference "JP1")
+					(reference "SJ1")
 					(unit 1)
 				)
 			)

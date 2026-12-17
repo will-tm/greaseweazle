@@ -123,8 +123,8 @@
 		(layer "F.Fab")
 		(uuid "a8343aab-686e-4db7-8b93-d5b0ba627e3f")
 	)
-	(fp_line (start -2 -1.6)(end 2 -1.6)(stroke(width 0.16)(type solid))(layer "F.SilkS")(uuid "64ac3ba2-9559-4d99-924e-39b0ab40af81"))
-	(fp_line (start -2 1.6)(end 2 1.6)(stroke(width 0.16)(type solid))(layer "F.SilkS")(uuid "6401ba87-e92e-4532-965a-35a911ba4de2"))
+	(fp_line (start -1.45 -1.6)(end 2 -1.6)(stroke(width 0.16)(type solid))(layer "F.SilkS")(uuid "64ac3ba2-9559-4d99-924e-39b0ab40af81"))
+	(fp_line (start -1.45 1.6)(end 2 1.6)(stroke(width 0.16)(type solid))(layer "F.SilkS")(uuid "6401ba87-e92e-4532-965a-35a911ba4de2"))
 	(pad "" smd roundrect
 		(at -1.1375 -0.95)
 		(size 1.425 0.7)

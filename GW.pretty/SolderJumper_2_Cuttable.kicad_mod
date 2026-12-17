@@ -1,0 +1,117 @@
+(footprint "SolderJumper_2_Cuttable"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Normally closed USB power link, 0.30 mm cuttable copper bridge, no paste")
+	(property "Reference" "REF**"
+		(at 0 -1.7 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c36af60-5bb9-58c5-b7dd-b9425e08e442")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB 5V"
+		(at 0 1.7 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "23ab384a-5225-56aa-abec-5a685636ba61")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8539ce05-a5ad-5b68-a32e-df27f725fc1a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ca8847b-9fb3-54f9-821f-c03d4a13f8a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(net_tie_pad_groups "1, 2")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.35 -0.15)
+		(end 0.35 0.15)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "68df9f1f-3cb1-53c2-9fe8-0025bd8f76ef")
+	)
+	(fp_rect
+		(start -0.25 -0.75)
+		(end 0.25 0.75)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "d66a35ef-e41e-5c71-95dc-4a61a2b3444c")
+	)
+	(fp_rect
+		(start -1.58 -1.08)
+		(end 1.58 1.08)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "13d55363-f5a4-529e-a854-4314ce6376d6")
+	)
+	(fp_rect
+		(start -1.75 -1.25)
+		(end 1.75 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "56839f3b-46d3-5538-9af8-0478bcd7ef5e")
+	)
+	(pad "1" smd rect
+		(at -0.75 0)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask")
+		(clearance 0.32)
+		(uuid "05187119-ca19-57fe-92b9-cc167c0342b5")
+	)
+	(pad "2" smd rect
+		(at 0.75 0)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask")
+		(clearance 0.32)
+		(uuid "1fa5dece-5690-5e0c-9d39-bcb18fd98c79")
+	)
+	(embedded_fonts no)
+)
